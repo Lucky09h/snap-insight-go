@@ -8,6 +8,7 @@ import {
 } from "@/components/blog/article-navigation";
 
 const title = "How to Analyze an Image With AI";
+const metaTitle = "How to Analyze an Image With AI: 5 Steps | SnapInfo";
 const description =
   "Follow the steps to analyze a photo with AI: choose or capture an image, review the main subject's likely name, description, and common uses, then copy or share the result.";
 const url = "https://snap-insight-go.lovable.app/blog/how-to-analyze-an-image-with-ai";
@@ -62,9 +63,9 @@ export const Route = createFileRoute("/blog/how-to-analyze-an-image-with-ai")({
   component: ArticlePage,
   head: () => ({
     meta: [
-      { title: `${title}: A Simple Step-by-Step Guide | SnapInfo AI` },
+      { title: metaTitle },
       { name: "description", content: description },
-      { property: "og:title", content: `${title}: A Simple Step-by-Step Guide | SnapInfo AI` },
+      { property: "og:title", content: metaTitle },
       { property: "og:description", content: description },
       { property: "og:url", content: url },
       { property: "og:type", content: "article" },
@@ -74,7 +75,7 @@ export const Route = createFileRoute("/blog/how-to-analyze-an-image-with-ai")({
           "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/9377cf31-c602-4be3-a674-81143d142fe1/id-preview-a45ace0e--7171be51-f56b-4c7c-b6ee-2ba5b2228b32.lovable.app-1778180244331.png",
       },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: `${title}: A Simple Step-by-Step Guide | SnapInfo AI` },
+      { name: "twitter:title", content: metaTitle },
       {
         name: "twitter:image",
         content:
