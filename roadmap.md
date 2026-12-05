@@ -1,3 +1,3 @@
-- [ ] Audit current homepage and five existing articles against the supplied keyword data and verified analyzer capabilities.
-- [ ] Improve the four prioritized existing articles, their SEO metadata, keyword focus, and relevant links without creating or renaming routes.
-- [ ] Verify mobile/content metadata, structured data, preserved integrations, and run available checks; leave unpublished.
+- [x] Audit the homepage and all five existing articles against supplied Search Console findings and verified analyzer capabilities.
+- [x] Refine the four prioritized articles, their SEO titles/descriptions, keyword focus, and homepage cross-links without changing routes.
+- [x] Verify mobile rendering, metadata, structured data, preserved integrations, and available checks; leave unpublished.
